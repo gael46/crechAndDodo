@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#c9f0e7">
+  <meta name="theme-color" content="#f5ca45">
   <meta name="description" content="Découvrez Crèch’And Dodo, crèche associative à Muret : une petite structure, des repas préparés sur place et un projet partagé avec les familles.">
   <title>Crèch’And Dodo — Une crèche associative à Muret</title>
   <link rel="stylesheet" href="styles.css">
@@ -26,68 +26,24 @@
 
   <main id="contenu">
     <section class="hero" id="accueil" aria-labelledby="hero-title">
-      <div class="hero-table">
-        <svg class="hero-table__diagram" viewBox="0 0 560 560" aria-hidden="true" focusable="false">
-          <circle class="table-ring table-ring--outer" cx="280" cy="280" r="220" />
-          <circle class="table-ring table-ring--inner" cx="280" cy="280" r="185" />
-          <g class="seat" style="--i: 0"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 1"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 2"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 3"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 4"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 5"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 6"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 7"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 8"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 9"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 10"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 11"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 12"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 13"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 14"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 15"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 16"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--yellow" style="--i: 17"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat" style="--i: 18"><circle cx="280" cy="56" r="10" /></g>
-          <g class="seat seat--coral" style="--i: 19"><circle cx="280" cy="56" r="10" /></g>
-        </svg>
-
-        <div class="hero-message">
-          <h1 id="hero-title">20 enfants maximum, un projet partagé.</h1>
-          <p>Crèch’And Dodo est une petite crèche associative à Muret. Les repas sont préparés sur place.</p>
-          <p class="hero-capacity">Une capacité d’accueil de 20 enfants.</p>
+      <div class="hero-spread">
+        <div class="hero-page hero-page--welcome">
+          <div class="hero-message">
+            <h1 id="hero-title">Une crèche associative, portée par les familles.</h1>
+            <p>Crèch’And Dodo est une petite crèche associative à Muret, qui accueille jusqu’à 20 enfants, avec des repas préparés sur place.</p>
+          </div>
           <div class="hero-actions">
             <a class="button button--primary" href="#association">Découvrir l’association</a>
             <a class="button button--text" href="#contact">Voir les contacts</a>
           </div>
         </div>
-      </div>
-      <p class="hero-caption">Chaque repère représente une place de capacité, pas l’effectif présent.</p>
-      <div class="hero-edge" aria-hidden="true"><span>Familles</span><span>Équipe</span><span>Enfants</span></div>
-    </section>
-
-    <section class="association section-shell" id="association" aria-labelledby="association-title">
-      <div class="association__intro">
-        <h2 id="association-title">Une crèche associative, portée par les familles.</h2>
-        <p>Déclarée en 1985, l’association Crèch’And Dodo gère la structure à Muret. Familles et professionnels prennent part au projet et aux décisions qui font vivre la crèche.</p>
-        <p>La petite taille de la structure permet aux parents et à l’équipe de se rencontrer et de construire ensemble le quotidien des enfants.</p>
-      </div>
-      <div class="association__agenda" aria-label="La participation des familles">
-        <p class="agenda-title">Dans la vie de la crèche</p>
-        <ul class="agenda-list">
-          <li><span>Réunions</span><span>Échanger et décider ensemble</span></li>
-          <li><span>Temps forts</span><span>Préparer les événements de la crèche</span></li>
-          <li><span>Au quotidien</span><span>Partager des moments avec les enfants et l’équipe</span></li>
-          <li><span>Sorties</span><span>Accompagner les activités à l’extérieur</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="repas" aria-labelledby="repas-title">
-      <div class="repas__label" aria-hidden="true">À table<br>ensemble</div>
-      <div class="repas__copy">
-        <h2 id="repas-title">Les repas sont préparés sur place.</h2>
-        <p>Une petite structure, des repas préparés sur place : un repère concret du quotidien de Crèch’And Dodo.</p>
+        <aside class="hero-page hero-page--notes" aria-label="Repères sur la crèche">
+          <p class="hero-capacity"><strong>20</strong><span>enfants<br>maximum</span></p>
+          <div class="note-rule" aria-hidden="true"></div>
+          <p class="note-copy">Les familles et les professionnels prennent part au projet.</p>
+          <a class="note-link" href="#association">Comment ça marche&nbsp;?</a>
+          <p class="note-footer">Muret · depuis 1985</p>
+        </aside>
       </div>
     </section>
 
@@ -110,6 +66,31 @@
           <dd>28 Boulevard Aristide Briand<br>31600 Muret</dd>
         </div>
       </dl>
+    </section>
+
+    <section class="association section-shell" id="association" aria-labelledby="association-title">
+      <div class="association__intro">
+        <h2 id="association-title">Les familles font vivre la crèche.</h2>
+        <p>Déclarée en 1985, l’association Crèch’And Dodo gère la structure à Muret. Familles et professionnels prennent part au projet et aux décisions qui font vivre la crèche.</p>
+        <p>La petite taille de la structure permet aux parents et à l’équipe de se rencontrer et de construire ensemble le quotidien des enfants.</p>
+      </div>
+      <div class="association__agenda" aria-label="La participation des familles">
+        <p class="agenda-title">Dans la vie de la crèche</p>
+        <ul class="agenda-list">
+          <li><span>Réunions</span><span>Échanger et décider ensemble</span></li>
+          <li><span>Temps forts</span><span>Préparer les événements de la crèche</span></li>
+          <li><span>Au quotidien</span><span>Partager des moments avec les enfants et l’équipe</span></li>
+          <li><span>Sorties</span><span>Accompagner les activités à l’extérieur</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="repas" aria-labelledby="repas-title">
+      <div class="repas__label" aria-hidden="true">À table<br>ensemble</div>
+      <div class="repas__copy">
+        <h2 id="repas-title">Les repas sont préparés sur place.</h2>
+        <p>Une petite structure, des repas préparés sur place : un repère concret du quotidien de Crèch’And Dodo.</p>
+      </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">

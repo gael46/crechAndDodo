@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T11:56:38+01:00",
+  "title": "Design System: Crèch’And Dodo",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Deep Plum Ink",
+        "canonical": "#29244e",
+        "tonalRamp": [
+          "#21202d",
+          "#2e2857",
+          "#40387a",
+          "#53489d",
+          "#6c62b7",
+          "#8d85c7",
+          "#b7b2dc",
+          "#f1f1f4"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Lavender-White Paper",
+        "canonical": "#f7f5ff",
+        "tonalRamp": [
+          "#232133",
+          "#3b394b",
+          "#535163",
+          "#6b697b",
+          "#848292",
+          "#9d9baa",
+          "#c2c1cc",
+          "#f3f2f8"
+        ]
+      },
+      "sun": {
+        "role": "secondary",
+        "displayName": "Sunny Yellow",
+        "canonical": "#f5ca45",
+        "tonalRamp": [
+          "#362e17",
+          "#795d07",
+          "#a98209",
+          "#daa70c",
+          "#f3c125",
+          "#f6cf56",
+          "#f9e195",
+          "#f6f4ee"
+        ]
+      },
+      "leaf": {
+        "role": "secondary",
+        "displayName": "Leaf Paper",
+        "canonical": "#95cf91",
+        "tonalRamp": [
+          "#202d1f",
+          "#2a5927",
+          "#3b7c36",
+          "#4ca046",
+          "#65b95f",
+          "#87c983",
+          "#b4ddb1",
+          "#f1f4f0"
+        ]
+      },
+      "coral": {
+        "role": "secondary",
+        "displayName": "Tomato Marker",
+        "canonical": "#ed725a",
+        "tonalRamp": [
+          "#341d18",
+          "#731d0d",
+          "#a12912",
+          "#cf3517",
+          "#e84e30",
+          "#ed755e",
+          "#f4a99a",
+          "#f6f0ef"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Sky Blue Paper",
+        "canonical": "#788fdb",
+        "tonalRamp": [
+          "#1c2130",
+          "#1b2c65",
+          "#263e8d",
+          "#304fb5",
+          "#4a69cf",
+          "#728ad9",
+          "#a6b6e7",
+          "#f0f1f5"
+        ]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Clean White",
+        "canonical": "#ffffff"
+      },
+      "leaf-deep": {
+        "role": "primary",
+        "displayName": "Leaf Ink",
+        "canonical": "#17452e"
+      },
+      "coral-deep": {
+        "role": "primary",
+        "displayName": "Coral Ink",
+        "canonical": "#50201d"
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Blue Ink",
+        "canonical": "#182454"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule Ink",
+        "canonical": "rgba(41, 36, 78, 0.3)"
+      },
+      "ink-soft": {
+        "role": "primary",
+        "displayName": "Soft Plum Ink",
+        "canonical": "#423c69"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Hand lettering",
+        "purpose": "Hero and section headings, the wordmark, and the capacity number."
+      },
+      "body": {
+        "displayName": "Clear body",
+        "purpose": "Paragraphs, navigation, and practical details."
+      },
+      "label": {
+        "displayName": "Compact label",
+        "purpose": "Navigation, labels, and contact roles."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Settles the paper capacity panel on hover."
+      },
+      {
+        "name": "paper-hover",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Gives the call-to-action and paper pieces a small, tactile response."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "navigation-stack",
+        "value": "760px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Header Call",
+      "kind": "button",
+      "refersTo": "header-call",
+      "description": "The main phone action stays visible in the yellow paper header.",
+      "html": "<a class=\"ds-header-call\" href=\"tel:+33561569065\">Appeler la crèche</a>",
+      "css": ".ds-header-call { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; padding: 0.72rem 1.25rem; border-radius: 48% 52% 46% 54% / 54% 46% 54% 46%; background: #182454; color: #fff; font: 900 0.96rem/1.2 'Nunito Sans', sans-serif; text-decoration: none; transform: rotate(2deg); transition: transform 220ms cubic-bezier(0.16,1,0.3,1), background-color 180ms ease; } .ds-header-call:hover { background: #29244e; transform: rotate(-1deg) translateY(-2px); } .ds-header-call:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-header-call:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "primary-action",
+      "description": "A coral cut-paper action for discovering the association.",
+      "html": "<a class=\"ds-primary-action\" href=\"#association\">Découvrir l’association</a>",
+      "css": ".ds-primary-action { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; padding: 0.72rem 1.25rem; background: #ed725a; color: #50201d; clip-path: polygon(2% 2%,98% 0,100% 91%,4% 100%,0 10%); font: 900 0.96rem/1.2 'Nunito Sans', sans-serif; text-decoration: none; transform: rotate(-1deg); transition: transform 220ms cubic-bezier(0.16,1,0.3,1), background-color 180ms ease; } .ds-primary-action:hover { background: #f5ca45; color: #29244e; transform: rotate(1deg) translateY(-2px); } .ds-primary-action:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-primary-action:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Wordmark",
+      "kind": "custom",
+      "description": "Hand-lettered name above a steady location line.",
+      "html": "<a class=\"ds-wordmark\" href=\"#accueil\"><span>Crèch’And Dodo</span><small>Crèche associative · Muret</small></a>",
+      "css": ".ds-wordmark { display: grid; gap: 0; color: #29244e; text-decoration: none; } .ds-wordmark span { font: 700 1.55rem/1.05 Kalam, sans-serif; letter-spacing: -0.035em; transform: rotate(-1.5deg); } .ds-wordmark small { font: 700 0.8rem/1.35 'Nunito Sans', sans-serif; } .ds-wordmark:hover span { text-decoration: underline; text-decoration-color: #50201d; text-underline-offset: 0.14em; } .ds-wordmark:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-wordmark:active { opacity: 0.85; }"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "description": "Open ink links across the yellow header, with a lively but readable rhythm.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigation principale\"><a href=\"#association\">L’association</a><a href=\"#infos\">L’accueil</a><a href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: clamp(0.8rem,2vw,2rem); color: #29244e; font: 850 0.94rem/1.4 'Nunito Sans', sans-serif; } .ds-nav a { color: inherit; text-decoration-color: transparent; text-decoration-thickness: 3px; text-underline-offset: 0.35em; } .ds-nav a:hover { text-decoration-color: #50201d; } .ds-nav a:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-nav a:active { opacity: 0.8; }"
+    },
+    {
+      "name": "Hero Capacity Panel",
+      "kind": "custom",
+      "description": "The confirmed capacity and family role sit on one irregular coral sheet.",
+      "html": "<aside class=\"ds-paper-panel\" aria-label=\"Repères sur la crèche\"><p><strong>20</strong><span>enfants maximum</span></p></aside>",
+      "css": ".ds-paper-panel { display: flex; min-height: 350px; flex-direction: column; justify-content: center; padding: 2.4rem; background: #ed725a; color: #50201d; clip-path: polygon(4% 3%,91% 0,100% 8%,96% 95%,85% 98%,7% 100%,0 90%,2% 15%); transform: rotate(3deg); transition: transform 280ms cubic-bezier(0.16,1,0.3,1); } .ds-paper-panel:hover { transform: rotate(1deg) translateY(-3px); } .ds-paper-panel strong { font: 700 clamp(3.2rem,4.2vw,4.6rem)/1 Kalam, sans-serif; letter-spacing: -0.04em; } .ds-paper-panel span { font: 900 1.05rem/1.18 'Nunito Sans', sans-serif; } .ds-paper-panel:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-paper-panel:active { transform: rotate(2deg); }"
+    },
+    {
+      "name": "Practical List",
+      "kind": "custom",
+      "description": "Open definition-list rows keep the important logistics easy to scan.",
+      "html": "<dl class=\"ds-practical\"><div><dt>Horaires</dt><dd>Du lundi au vendredi, de 7h30 à 18h30</dd></div></dl>",
+      "css": ".ds-practical { margin: 0; color: #29244e; } .ds-practical div { display: grid; grid-template-columns: minmax(9rem,0.58fr) 1fr; gap: 1.5rem; padding: 1.15rem 0; border-top: 2px solid rgba(41,36,78,.3); } .ds-practical dt { font-weight: 900; } .ds-practical dd { margin: 0; } .ds-practical div:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-practical div:active { opacity: .8; }"
+    },
+    {
+      "name": "Family Agenda Sheet",
+      "kind": "custom",
+      "description": "A white sheet and ruled list sit directly on the blue association field.",
+      "html": "<ul class=\"ds-agenda\"><li><span>Réunions</span><span>Échanger et décider ensemble</span></li></ul>",
+      "css": ".ds-agenda { margin: 0; padding: 0; list-style: none; border-top: 2px solid rgba(41,36,78,.3); color: #29244e; } .ds-agenda li { display: grid; grid-template-columns: minmax(8.5rem,.6fr) 1fr; gap: 1.25rem; padding: 1rem 0; border-bottom: 2px solid rgba(41,36,78,.3); } .ds-agenda li span:first-child { font-weight: 900; } .ds-agenda li:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-agenda li:active { opacity: .8; }"
+    },
+    {
+      "name": "Meal Paper Label",
+      "kind": "custom",
+      "description": "An angled leaf-paper label accompanies the on-site meal section.",
+      "html": "<div class=\"ds-meal-label\" aria-hidden=\"true\">À table<br>ensemble</div>",
+      "css": ".ds-meal-label { display: grid; width: fit-content; min-width: 195px; min-height: 155px; place-content: center; padding: 1.25rem; background: #95cf91; color: #17452e; clip-path: polygon(5% 0,100% 5%,95% 100%,0 92%); font: 700 clamp(1.8rem,3vw,2.5rem)/.98 Kalam, sans-serif; text-align: center; transform: rotate(-4deg); transition: transform 220ms cubic-bezier(.16,1,.3,1); } .ds-meal-label:hover { transform: rotate(-1deg); } .ds-meal-label:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-meal-label:active { transform: rotate(-2deg) scale(.98); }"
+    },
+    {
+      "name": "Contact Channel",
+      "kind": "custom",
+      "description": "Contact links form two open columns on the coral closing field.",
+      "html": "<div class=\"ds-contact-channel\"><h3>L’équipe de la crèche</h3><a href=\"tel:+33561569065\">05 61 56 90 65</a></div>",
+      "css": ".ds-contact-channel { padding-top: .8rem; border-top: 3px solid #50201d; color: #50201d; } .ds-contact-channel h3 { margin: 0 0 1rem; font: 700 1.3rem/1.3 Kalam, sans-serif; } .ds-contact-channel a { display: block; width: fit-content; margin-bottom: .55rem; overflow-wrap: anywhere; color: inherit; } .ds-contact-channel a:hover { text-decoration-thickness: 2px; } .ds-contact-channel a:focus-visible { outline: 3px solid #182454; outline-offset: 4px; } .ds-contact-channel a:active { opacity: .8; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Le collage des petits artistes",
+    "overview": "The page feels assembled by children: hand-lettered headlines, boldly cut color fields, and paper shapes that overlap with a little wobble. It trades a formal brochure's panels and quiet rows for the bright, tactile energy of a shared art table. The image is made from color, shape, and type rather than child photos or invented testimonials.\n\nKalam gives the headlines a drawn voice. Nunito Sans keeps practical information easy to scan. The result is playful without making parents work harder to find the childcare offer, family participation, practical details, or contact route.",
+    "keyCharacteristics": [
+      "Hand-lettered headings with readable, steady body copy.",
+      "Sunny yellow, leaf green, coral, and blue create full-page color fields.",
+      "Cut edges, rotated paper pieces, and taped corners make the composition feel hand-assembled."
+    ],
+    "rules": [
+      {
+        "name": "The Paper Carries the Color Rule",
+        "body": "Let each large section own a paper color; do not scatter a rainbow of small accents across a neutral card grid.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Stays Legible Rule",
+        "body": "Pair body copy with dark ink on colored fields: leaf-deep (#17452e), coral-deep (#50201d), or blue-deep (#182454). Never rely on color alone for meaning.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use Kalam for hand-lettered headings and Nunito Sans for practical copy.",
+      "Do keep Appeler la crèche visible in the header and the contact channels at the end of the page.",
+      "Do use leaf-deep (#17452e), coral-deep (#50201d), and blue-deep (#182454) for body text on their matching colored fields.",
+      "Do keep paper shapes responsive and reduce nonessential transitions when prefers-reduced-motion is set."
+    ],
+    "donts": [
+      "Don't return to blue-and-orange brochure panels or notebook tabs.",
+      "Don't use repeated card grids, floating shadows, gradients, or beige page backgrounds.",
+      "Don't let decorative shapes crowd the facts, association explanation, or contact links.",
+      "Don't use child photos, personal names, unconfirmed claims, or color alone to communicate information."
+    ]
+  }
+}

@@ -18,19 +18,19 @@ Open decisions: Confirm current operating details with the association before pu
 ## Direction contract
 
 ### THESIS
-Crèch’And Dodo feels like a page assembled by children, replacing the formal brochure look with a lively, tactile celebration of family life.
+Crèch’And Dodo feels like an open, natural welcome for families: calm enough to make practical details easy to scan, with a little hand-drawn warmth left in the headings.
 
 ### OWN-WORLD
-Crayon-like lettering, torn cut-paper edges, and uneven overlaps carry the page. A bright paper palette of sunny yellow, leaf green, tomato coral, and cobalt blue sits on a cool lavender-white ground; Kalam gives headings a hand-drawn voice while Nunito Sans keeps practical information clear.
+Kalam headings and Nunito Sans practical copy sit on a soft green-white paper ground. Deep leaf ink, pale sage fields, and a restrained wheat-yellow accent carry the palette. Simple rounded panels and open ruled lists replace busy overlaps and tilted paper pieces.
 
 ### STORY
-Families and public institutions first understand that this is a small associative creche in Muret and how families help run it, then find the practical welcome details, meals prepared on site, and direct ways to contact the team or association. All existing copy, facts, and contact details stay intact.
+Families and public institutions first understand that this is a small associative creche in Muret, then quickly check ages, hours, and address. The page next explains how families help run it, highlights meals prepared on site, and ends with direct ways to contact the team or association. All existing copy, facts, and contact details stay intact.
 
 ### FIRST VIEWPORT
-The first screen is an open, layered paper collage: the existing headline and paragraph read first on the left, while the capacity and family-participation details sit on an oversized, irregular cut-paper panel at right. Hand-lettered headings, bright color fields, and small angled paper pieces carry the child-made feeling. The existing “Appeler la crèche” action stays prominent in the header; “Découvrir l’association” and “Voir les contacts” remain visible beneath the copy. The practical section begins immediately below the collage.
+The first screen is an open two-column welcome on soft green-white paper: the existing headline and paragraph lead on the left, with capacity and family-participation details on a pale sage panel at right. “Appeler la crèche” stays easy to find in the header; “Découvrir l’association” and “Voir les contacts” remain below the copy. A simple horizontal strip of ages, hours, and address follows, then a wide family-association section, a restrained wheat-yellow meal field, and a pale sage contact field. The header navigation follows the same story order.
 
 ### FORM
-One child-made neighborhood collage: overlapping paper fields, clipped cut-paper edges, bright marker-like hand lettering, and slightly rotated pieces carry the site from hero through navigation, contact, and practical details. seed: none (pinned), “Crayon drawings and cut-paper shapes” and “Understand how the family association works”.
+An open natural-paper composition: restrained sage and wheat fields, deep green ink, clear ruled facts, and hand-lettered headings. Keep large shapes still, use one gentle hover response, and let responsive spacing preserve the horizontal facts strip until it needs to stack. seed: none (pinned), “Make it calmer and more natural”.
 
 ### FINISH
 "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"

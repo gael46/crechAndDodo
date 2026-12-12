@@ -1,84 +1,87 @@
 ---
 name: Crèch’And Dodo
-description: A calm, natural welcome for a family-run crèche.
+description: A lively garden-inspired welcome for the parent-led crèche in Muret.
 colors:
-  ink: "#263d33"
-  ink-soft: "#496052"
-  paper: "#f7f9f4"
-  paper-white: "#ffffff"
-  sun: "#e7d39a"
-  leaf: "#dce8dc"
-  leaf-deep: "#284b3b"
-  mist: "#e3ebe6"
-  mist-ink: "#304b3e"
-  rule: "rgba(38, 61, 51, 0.22)"
+  leaf: "#174f37"
+  leaf-deep: "#123b2b"
+  leaf-mid: "#36734b"
+  paper: "#fffaf0"
+  white: "#fffdf7"
+  coral: "#ff806d"
+  sun: "#ffdf62"
+  mint: "#a9ddb4"
+  sky: "#b6e3ed"
+  blue: "#287c91"
+  pink: "#f5b5c3"
+  rule: "rgba(18, 59, 43, 0.32)"
 typography:
   display:
-    fontFamily: "Kalam, Nunito Sans, sans-serif"
-    fontSize: "clamp(3rem, 5vw, 4.8rem)"
+    fontFamily: "Bricolage Grotesque, Nunito Sans, sans-serif"
+    fontSize: "clamp(3.8rem, 7vw, 6rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "-0.04em"
+  hand:
+    fontFamily: "Kalam, cursive"
+    fontSize: "clamp(1.3rem, 2vw, 1.7rem)"
     fontWeight: 700
-    lineHeight: 0.98
-    letterSpacing: "-0.025em"
+    lineHeight: 1.25
   body:
     fontFamily: "Nunito Sans, Segoe UI, sans-serif"
     fontSize: "1.05rem"
     fontWeight: 400
     lineHeight: 1.62
-  label:
-    fontFamily: "Nunito Sans, Segoe UI, sans-serif"
-    fontSize: "0.8rem"
-    fontWeight: 700
-    lineHeight: 1.35
 rounded:
-  small: "4px"
-  organic: "1.5rem 1.2rem 1.7rem 1.3rem"
+  pill: "999px"
 spacing:
-  compact: "0.5rem"
+  compact: "0.6rem"
   control: "1rem"
   section: "clamp(4rem, 8vw, 7rem)"
   content: "1240px"
 components:
-  primary-action:
-    backgroundColor: "{colors.sun}"
-    textColor: "{colors.ink}"
-    padding: "0.72rem 1.25rem"
-    height: "50px"
-    rounded: "999px"
   header-call:
-    backgroundColor: "{colors.leaf-deep}"
-    textColor: "{colors.paper-white}"
-    padding: "0.72rem 1.25rem"
-    height: "50px"
-    rounded: "999px"
-  paper-panel:
     backgroundColor: "{colors.leaf}"
+    textColor: "{colors.white}"
+    padding: "0.72rem 1.2rem"
+    height: "50px"
+    rounded: "{rounded.pill}"
+  primary-action:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.white}"
+    padding: "0.72rem 1.35rem"
+    height: "54px"
+    rounded: "{rounded.pill}"
+  garden-welcome:
+    backgroundColor: "{colors.sky}"
     textColor: "{colors.leaf-deep}"
-    padding: "2.4rem"
+    padding: "clamp(2.4rem, 5vw, 4.4rem) 0.5rem"
+  family-life:
+    backgroundColor: "{colors.coral}"
+    textColor: "{colors.leaf-deep}"
+    padding: "clamp(5rem, 9vw, 8rem) 0"
 ---
 
 # Design System: Crèch’And Dodo
 
 <!-- impeccable:design-map -->
 Name: Crèch’And Dodo
-Colors: primary: forest ink #263d33; secondary: wheat #e7d39a; neutral: paper #f7f9f4; primary: leaf-deep #284b3b; primary: mist #e3ebe6; primary: ink-soft #496052 (+4 more in the sidecar)
-Fonts: Kalam (display); Nunito Sans (body, label)
-Type sizes: display clamp(3rem, 5vw, 4.8rem), body 1.05rem, label 0.8rem
-Spacing: compact 0.5rem, control 1rem, section clamp(4rem, 8vw, 7rem), content 1240px
-Radius: small 8px, soft organic 1.5rem 1.2rem 1.7rem 1.3rem
-North Star: “Un accueil naturel, clair et partagé”
+Colors: primary: ink #263d33; secondary: sun #ffdf62; neutral: paper #fffaf0; primary: leaf-deep #123b2b; primary: ink-soft #496052; primary: mist-ink #304b3e; secondary: leaf #174f37 (+3 more in the sidecar)
+Fonts: Bricolage Grotesque (display); Kalam (hand); Nunito Sans (body)
+Type sizes: display clamp(3.8rem, 7vw, 6rem), hand clamp(1.3rem, 2vw, 1.7rem), body 1.05rem
+Spacing: compact 0.6rem, control 1rem, section clamp(4rem, 8vw, 7rem), content 1240px
+Radius: pill 999px
+North Star: “Le jardin des petits.”
 Rules:
-- The Natural Paper Rule. Let soft white and sage carry the page; reserve wheat yellow for a small, meaningful accent.
-- The Green Ink Rule. Use deep green text on sage and pale natural fields, and keep contrast strong on every surface.
+- The Labeled Photo Rule. Generic imagery always carries a “Photo d’ambiance” caption and never stands in for the actual crèche.
+- The Clear Leaf Rule. Deep leaf ink carries essential text on every bright field.
 Don't:
-- Don't return to saturated collage fields, clipped buttons, or tilted paper panels.
-- Don't use repeated card grids, floating shadows, gradients, or beige page backgrounds.
-- Don't let decorative shapes crowd the facts, association explanation, or contact links.
-- Don't use child photos, personal names, unconfirmed claims, or color alone to communicate information.
+- Don't show children or imply generic photos depict the crèche's actual rooms.
+- Don't add unconfirmed fees, names, services, testimonials, or operating claims.
+- Don't let decoration crowd the practical facts or contact links.
 Do:
-- Do use Kalam for hand-lettered headings and Nunito Sans for practical copy.
-- Do keep “Appeler la crèche” visible in the header and the contact channels at the end of the page.
-- Do use deep green ink on sage and light paper surfaces.
-- Do use Kalam for expressive headings and Nunito Sans for practical information.
-- Do keep motion quiet and honor `prefers-reduced-motion`.
-Components (7): Header Call, Primary Action, Hero Capacity Panel, Practical List, Family Agenda, Meal Section, Contact Channels
+- Keep the phone action visible in the header and both contact channels at the end.
+- Caption generic photos as ambiance images until actual crèche photos are available.
+- Keep illustrations clear, colorful, and separate from factual details.
+- Preserve keyboard focus, readable contrast, responsive flow, and reduced-motion behavior.
+Components (15): Header, Primary action, Garden welcome, Family participation list, Practical facts, Meals, Contact, Footer, Header Call, Primary Action, Hero Capacity Panel, Practical List, Family Agenda, Meal Section, Contact Channels
 Full: .impeccable/design-full.md (read a section when you need its detail)

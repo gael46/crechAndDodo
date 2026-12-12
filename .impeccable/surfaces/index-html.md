@@ -5,32 +5,22 @@ primary_target: "index.html"
 related_targets: []
 ---
 
-## Homepage surface brief
-
-Scope: `index.html` and its local styles.
-Mode: Persuade.
-Audience: Parents and families considering childcare; public institutions looking for a local association to understand or refer.
-Job: Explain the small, parent-managed creche first, then make contact straightforward.
-Proof: Capacity of 20 children; meals prepared on site; families participate in the associative life.
-Constraints: French; static HTML/CSS; preserve all current copy, facts, and contact details. No fees, personal names, child photos, or invented testimonials. Use only confirmed facts from PRODUCT.md.
-Open decisions: Confirm current operating details with the association before publication.
-
 ## Direction contract
 
 ### THESIS
-Crèch’And Dodo feels like an open, natural welcome for families: calm enough to make practical details easy to scan, with a little hand-drawn warmth left in the headings.
+A playful garden path makes the association's shared care feel like a place families can enter and help tend, refusing the polished institutional brochure.
 
 ### OWN-WORLD
-Kalam headings and Nunito Sans practical copy sit on a soft green-white paper ground. Deep leaf ink, pale sage fields, and a restrained wheat-yellow accent carry the palette. Simple rounded panels and open ruled lists replace busy overlaps and tilted paper pieces.
+Leaf green, marigold, tomato red, sky blue, and petal pink fill tactile paper-like fields. Rounded but crisp plant and insect illustrations, friendly Kalam accents, and clear Bricolage/Nunito reading faces join generic garden and food photographs, each labeled as an ambiance photo.
 
 ### STORY
-Families and public institutions first understand that this is a small associative creche in Muret, then quickly check ages, hours, and address. The page next explains how families help run it, highlights meals prepared on site, and ends with direct ways to contact the team or association. All existing copy, facts, and contact details stay intact.
+Families quickly see that Crèch’And Dodo is a small associative crèche in Muret and that parents and professionals share its life. The path then opens into family participation, practical details, on-site meals, and distinct team and association contacts.
 
 ### FIRST VIEWPORT
-The first screen is an open two-column welcome on soft green-white paper: the existing headline and paragraph lead on the left, with capacity and family-participation details on a pale sage panel at right. “Appeler la crèche” stays easy to find in the header; “Découvrir l’association” and “Voir les contacts” remain below the copy. A simple horizontal strip of ages, hours, and address follows, then a wide family-association section, a restrained wheat-yellow meal field, and a pale sage contact field. The header navigation follows the same story order.
+A compact header keeps the call action visible. Below it, one oversized sunlit garden composition pairs the welcome and contact action with a large, clearly captioned garden photo, surrounded by original leaf and flower forms; a planted path line leads the eye toward the start of family participation.
 
 ### FORM
-An open natural-paper composition: restrained sage and wheat fields, deep green ink, clear ruled facts, and hand-lettered headings. Keep large shapes still, use one gentle hover response, and let responsive spacing preserve the horizontal facts strip until it needs to stack. seed: none (pinned), “Make it calmer and more natural”.
+The little garden, selected by the user: one bright garden path guides the homepage from welcome to family participation and then to practical details. Generic photos are explicitly labeled as ambiance imagery; no children or site-specific scenes are shown as real. The choice pins the world and homepage experience. seed: none (pinned), “Le jardin des petits”.
 
 ### FINISH
 "unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance"

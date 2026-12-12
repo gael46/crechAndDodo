@@ -1,136 +1,150 @@
 ---
 name: Crèch’And Dodo
-description: A calm, natural welcome for a family-run crèche.
+description: A lively garden-inspired welcome for the parent-led crèche in Muret.
 colors:
-  ink: "#263d33"
-  ink-soft: "#496052"
-  paper: "#f7f9f4"
-  paper-white: "#ffffff"
-  sun: "#e7d39a"
-  leaf: "#dce8dc"
-  leaf-deep: "#284b3b"
-  mist: "#e3ebe6"
-  mist-ink: "#304b3e"
-  rule: "rgba(38, 61, 51, 0.22)"
+  leaf: "#174f37"
+  leaf-deep: "#123b2b"
+  leaf-mid: "#36734b"
+  paper: "#fffaf0"
+  white: "#fffdf7"
+  coral: "#ff806d"
+  sun: "#ffdf62"
+  mint: "#a9ddb4"
+  sky: "#b6e3ed"
+  blue: "#287c91"
+  pink: "#f5b5c3"
+  rule: "rgba(18, 59, 43, 0.32)"
 typography:
   display:
-    fontFamily: "Kalam, Nunito Sans, sans-serif"
-    fontSize: "clamp(3rem, 5vw, 4.8rem)"
+    fontFamily: "Bricolage Grotesque, Nunito Sans, sans-serif"
+    fontSize: "clamp(3.8rem, 7vw, 6rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "-0.04em"
+  hand:
+    fontFamily: "Kalam, cursive"
+    fontSize: "clamp(1.3rem, 2vw, 1.7rem)"
     fontWeight: 700
-    lineHeight: 0.98
-    letterSpacing: "-0.025em"
+    lineHeight: 1.25
   body:
     fontFamily: "Nunito Sans, Segoe UI, sans-serif"
     fontSize: "1.05rem"
     fontWeight: 400
     lineHeight: 1.62
-  label:
-    fontFamily: "Nunito Sans, Segoe UI, sans-serif"
-    fontSize: "0.8rem"
-    fontWeight: 700
-    lineHeight: 1.35
 rounded:
-  small: "4px"
-  organic: "1.5rem 1.2rem 1.7rem 1.3rem"
+  pill: "999px"
 spacing:
-  compact: "0.5rem"
+  compact: "0.6rem"
   control: "1rem"
   section: "clamp(4rem, 8vw, 7rem)"
   content: "1240px"
 components:
-  primary-action:
-    backgroundColor: "{colors.sun}"
-    textColor: "{colors.ink}"
-    padding: "0.72rem 1.25rem"
-    height: "50px"
-    rounded: "999px"
   header-call:
-    backgroundColor: "{colors.leaf-deep}"
-    textColor: "{colors.paper-white}"
-    padding: "0.72rem 1.25rem"
-    height: "50px"
-    rounded: "999px"
-  paper-panel:
     backgroundColor: "{colors.leaf}"
+    textColor: "{colors.white}"
+    padding: "0.72rem 1.2rem"
+    height: "50px"
+    rounded: "{rounded.pill}"
+  primary-action:
+    backgroundColor: "{colors.leaf}"
+    textColor: "{colors.white}"
+    padding: "0.72rem 1.35rem"
+    height: "54px"
+    rounded: "{rounded.pill}"
+  garden-welcome:
+    backgroundColor: "{colors.sky}"
     textColor: "{colors.leaf-deep}"
-    padding: "2.4rem"
+    padding: "clamp(2.4rem, 5vw, 4.4rem) 0.5rem"
+  family-life:
+    backgroundColor: "{colors.coral}"
+    textColor: "{colors.leaf-deep}"
+    padding: "clamp(5rem, 9vw, 8rem) 0"
 ---
 
 # Design System: Crèch’And Dodo
 
 ## Overview
-**Creative North Star: “Un accueil naturel, clair et partagé”**
 
-The site feels like a quiet, welcoming place for families. Soft natural paper, deep green ink, and a restrained wheat-yellow accent create an unhurried setting. Kalam keeps a warm hand-lettered voice in the headings; Nunito Sans makes practical details and contact information straightforward to scan.
+**Creative North Star: “Le jardin des petits.”**
 
-**Key Characteristics:**
-- Green-white paper ground with pale sage and wheat fields used sparingly.
-- Open layouts, ruled lists, and clear section spacing instead of layered paper collage.
-- Expressive headings paired with calm body copy and restrained motion.
+The site feels like a sunny path through a lively garden: friendly, colorful, and shared. Crisp original plant illustrations guide the eye alongside clearly labeled ambiance photography. Photos stay generic until the association supplies images of its real spaces; no child faces appear.
+
+### Key Characteristics
+- Leaf green anchors sunny yellow, coral, sky blue, mint, and petal pink fields.
+- Bricolage Grotesque and Nunito Sans keep information clear; Kalam adds a small handwritten voice to welcoming labels.
+- Leaf, flower, and path motifs guide the scroll without hiding practical details or contact actions.
 
 ## Colors
-The palette draws from a sunlit garden: leaf greens, soft paper, and a small wheat accent.
+
+The full palette gives the page a joyful garden character while deep leaf ink keeps reading copy legible.
 
 ### Primary
-- **Forest Ink** (#263d33): Main copy, navigation, headings, and footer.
-- **Deep Leaf** (#284b3b): Action links and copy on sage fields.
-- **Soft Sage** (#dce8dc): Capacity panel and family-association section.
+- **Leaf Green** (#174f37): Main wordmark, buttons, and key text.
+- **Deep Leaf** (#123b2b): Body copy on bright fields and high-contrast headings.
+- **Sun Yellow** (#ffdf62): Practical information field and small cheerful accents.
+- **Coral** (#ff806d): Family participation field.
 
 ### Secondary
-- **Wheat** (#e7d39a): Primary discovery action and small moments of emphasis.
-- **Mist** (#e3ebe6): Contact field and subtle cool-green variation.
-- **Muted Clay** (#d9b6a7): Secondary token only; avoid using it as a large field.
+- **Sky Blue** (#b6e3ed): Welcome field.
+- **Mint** (#a9ddb4): Meal section.
+- **Petal Pink** (#f5b5c3): Contact field.
+- **Blue** (#287c91): Focus ring and link emphasis.
 
 ### Neutral
-- **Natural Paper** (#f7f9f4): Page and hero ground.
-- **White Paper** (#ffffff): Practical details surface.
-- **Soft Ink** (#496052): Secondary labels and headings.
+- **Garden Paper** (#fffaf0): Page background and header.
+- **White** (#fffdf7): Photo frames and contrast surfaces.
+- **Leaf Rule** (rgba(18, 59, 43, 0.32)): List separators and section details.
 
 ### Named Rules
-**The Natural Paper Rule.** Let soft white and sage carry the page; reserve wheat yellow for a small, meaningful accent.
+**The Labeled Photo Rule.** Generic imagery always carries a “Photo d’ambiance” caption and never stands in for the actual crèche.
 
-**The Green Ink Rule.** Use deep green text on sage and light paper surfaces, and keep contrast strong on every surface.
+**The Clear Leaf Rule.** Deep leaf ink carries essential text on every bright field.
 
 ## Typography
-**Display / Body Fonts:** Kalam (self-hosted headings); Nunito Sans (body, navigation, and practical details).
+
+**Display / Body Fonts:** Bricolage Grotesque for bold, rounded headlines; Nunito Sans for practical copy; Kalam for a few handwritten greetings.
 
 ### Hierarchy
-- **Display** (700, clamp(3rem, 5vw, 4.8rem), 0.98 line-height, -0.025em tracking): Hero headline.
-- **Headline** (700, clamp(2.35rem, 4vw, 3.7rem), 1.02 line-height): Section headings.
-- **Title** (700, 1.25–1.9rem): Contact channel names and key numbers.
-- **Body** (400–800, 1.05rem, 1.62 line-height): Explanations, list details, and contact information.
-- **Label** (700–800, 0.8–0.96rem): Navigation and compact labels.
+- **Display:** 800 weight, clamp(3.8rem, 7vw, 6rem), .92 line height, -.04em tracking. Use for the opening headline.
+- **Section headline:** 800 weight, clamp(2.55rem, 4.8vw, 4.6rem), .97 line height, -.04em tracking.
+- **Handwritten accent:** Kalam 700, clamp(1.3rem, 2vw, 1.7rem), 1.25 line height.
+- **Body:** 400 weight, 1.05rem, 1.62 line height.
+- **Label:** 800–900 weight, .8–.9rem.
 
 ## Layout
-Content sits within a flexible 1240px maximum width with a responsive side gutter (`clamp(1.2rem, 5vw, 4rem)`). The hero pairs welcome copy with one quiet capacity panel. Practical details form a three-column strip on wide screens, stacking into a readable list on small screens. Family participation gets a wide, open section. At 760px the header navigation moves below the wordmark; at 640px page sections stack. Section spacing grows with content (`clamp(4rem, 8vw, 7rem)`). Lists use thin green-tinted rules, not nested cards.
+
+A centered 1240px content area uses fluid side gutters. The welcome section places clear introductory copy and the primary action beside one generous captioned photograph, with original garden artwork connecting the two. Family participation leads into practical facts, meals, two contact routes, and a compact footer. Sections stack at 700px; navigation moves under the wordmark while the call action stays visible. Practical facts become a simple vertical definition list on mobile.
 
 ## Elevation & Depth
-The page uses no shadows. Depth comes from the alternation of natural paper, white, sage, and mist fields. **Shadow Vocabulary:** none.
+
+Photo frames use a soft, directional shadow to separate the image from the colored field: `0 14px 30px rgba(18, 59, 43, .18)`. Buttons use smaller matching shadows to signal an actionable surface. Other sections rely on their color fields and typography rather than nested boxes.
 
 ## Shapes
-Use soft, modest corner rounding for the capacity panel and pill-shaped actions. Keep sections still and aligned; avoid clipped edges, tilted pieces, and decorative tape. Rules are full-width list separators, not decorative sidebars.
+
+Buttons and the wordmark leaf are pill-shaped or circular. Photo edges remain rectangular inside white instant-photo frames. Plants are built from crisp filled vector forms rather than sketch effects. A thin curved boundary joins the sky welcome field to the coral participation section.
 
 ## Components
-- **Header and navigation:** Natural-paper header, deep green wordmark and links, and a solid deep-leaf call action. Keep “Appeler la crèche” visible.
-- **Primary action:** Wheat-yellow pill with dark ink and a gentle hover lift.
-- **Text action:** Plain ink link next to the primary discovery action.
-- **Hero capacity panel:** Pale sage field with a clear handwritten “20”, family-participation copy, and a fine green rule.
-- **Practical details:** White-paper section with ages, hours, and address in a horizontal definition-list strip; stack on narrow screens.
-- **Family agenda:** Open ruled list on a wide sage field, with no inset sheet or rotation.
-- **Meal label:** Hand-lettered phrase on the wheat meal field without a separate tag.
-- **Contact channels:** Two open columns on a mist field with thin separators and strong green links; stack on small screens.
-- **Footer:** Natural-paper ground, compact wordmark, and a return-to-top link.
+
+- **Header:** Paper ground, botanical wordmark, concise in-page navigation, and a visible green “Appeler la crèche” action.
+- **Primary action:** Green pill link with a drawn arrow, high contrast, and a small hover lift.
+- **Garden welcome:** Sky-blue field, large headline and introduction, framed ambiance photo, original botanical illustration, and a single action to the family section.
+- **Family participation list:** Open ruled rows on coral, paired with a short explanation of the associative model.
+- **Practical facts:** Open definition list on yellow; age, hours, and address stay easy to scan.
+- **Meals:** Framed ambiance food photo beside the confirmed on-site meal fact.
+- **Contact:** Pink field with two open routes, one for the team and one for the association.
+- **Footer:** Wordmark and return-to-top link on paper.
 
 ## Do's and Don'ts
 
-### Do:
-- **Do** use Kalam for expressive headings and Nunito Sans for practical information.
-- **Do** keep “Appeler la crèche” visible in the header and contact channels at the end of the page.
-- **Do** use deep green ink on sage and light paper surfaces.
-- **Do** keep responsive layouts clear and honor `prefers-reduced-motion`.
+### Do
+- Keep the phone action visible in the header and both contact channels at the end.
+- Caption generic photos as ambiance images until actual crèche photos are available.
+- Keep illustrations clear, colorful, and separate from factual details.
+- Preserve keyboard focus, readable contrast, responsive flow, and reduced-motion behavior.
 
-### Don't:
-- **Don't** return to saturated collage fields, clipped buttons, or tilted paper panels.
-- **Don't** use repeated card grids, floating shadows, gradients, or beige page backgrounds.
-- **Don't** let decoration crowd the facts, association explanation, or contact links.
-- **Don't** use child photos, personal names, unconfirmed claims, or color alone to communicate information.
+### Don't
+- Don't show children or imply generic photos depict the crèche's actual rooms.
+- Don't add unconfirmed fees, names, services, testimonials, or operating claims.
+- Don't let decoration crowd the practical facts or contact links.
+
+

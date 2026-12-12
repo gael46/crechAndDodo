@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f9f4">
-  <meta name="description" content="Découvrez Crèch’And Dodo, crèche associative à Muret : une petite structure, des repas préparés sur place et un projet partagé avec les familles.">
+  <meta name="theme-color" content="#174f37">
+  <meta name="description" content="Crèch’And Dodo est une crèche associative à Muret. Découvrez comment les familles participent au projet, puis trouvez les informations pratiques et les contacts.">
   <title>Crèch’And Dodo — Une crèche associative à Muret</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -13,12 +13,13 @@
 
   <header class="site-header">
     <a class="wordmark" href="#accueil" aria-label="Crèch’And Dodo, accueil">
+      <span class="wordmark__leaf" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M33 6C18 6 8 12 8 24c0 6 4 10 10 10C30 34 34 20 33 6Z" fill="currentColor"/><path d="M8 34c5-9 12-15 22-21" fill="none" stroke="#fffdf7" stroke-width="2.5" stroke-linecap="round"/></svg></span>
       <span class="wordmark__name">Crèch’And Dodo</span>
-      <span class="wordmark__place">Crèche associative · Muret</span>
+      <span class="wordmark__place">Crèche associative <span aria-hidden="true">·</span> Muret</span>
     </a>
     <nav class="site-nav" aria-label="Navigation principale">
-      <a href="#infos">L’accueil</a>
       <a href="#association">L’association</a>
+      <a href="#infos">L’accueil</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="header-call" href="tel:+33561569065">Appeler la crèche</a>
@@ -26,88 +27,101 @@
 
   <main id="contenu">
     <section class="hero" id="accueil" aria-labelledby="hero-title">
-      <div class="hero-spread">
-        <div class="hero-page hero-page--welcome">
-          <div class="hero-message">
-            <h1 id="hero-title">Une crèche associative, portée par les familles.</h1>
-            <p>Crèch’And Dodo est une petite crèche associative à Muret, qui accueille jusqu’à 20 enfants, avec des repas préparés sur place.</p>
+      <div class="hero__inner">
+        <div class="garden-hero">
+          <div class="garden-hero__copy">
+            <p class="garden-hello">Bienvenue chez Crèch’And Dodo&nbsp;!</p>
+            <h1 id="hero-title">Grandir <span>ensemble,</span><br>à son rythme.</h1>
+            <p class="hero-copy">À Crèch’And Dodo, les familles et les professionnels font vivre ensemble une crèche associative à Muret, pour 20 enfants.</p>
+            <a class="button button--primary" href="#association">Découvrir la vie de la crèche <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
           </div>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#association">Découvrir l’association</a>
-            <a class="button button--text" href="#contact">Voir les contacts</a>
+          <figure class="garden-photo">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Fleurs roses et blanches dans un jardin — photo d’ambiance" fetchpriority="high">
+            <figcaption>Un petit coin de nature <span>· Photo d’ambiance</span></figcaption>
+          </figure>
+          <img class="garden-drawing" src="assets/illustrations/garden.svg" alt="" aria-hidden="true">
+          <span class="garden-sun" aria-hidden="true"></span>
+        </div>
+        <a class="hero-scroll" href="#association"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg> La vie de l’association</a>
+      </div>
+    </section>
+
+    <section class="association" id="association" aria-labelledby="association-title">
+      <div class="association__inner">
+        <div class="association__intro">
+          <h2 id="association-title">Les familles font partie de <span>l’aventure&nbsp;!</span></h2>
+          <p>Déclarée en 1985, l’association Crèch’And Dodo gère la structure à Muret. Familles et professionnels prennent part au projet et aux décisions qui font vivre la crèche.</p>
+          <p>La petite taille de la structure permet aux parents et à l’équipe de se rencontrer et de construire ensemble le quotidien des enfants.</p>
+        </div>
+
+        <div class="family-life" role="group" aria-label="Les familles participent à la vie de la crèche">
+          <div class="family-life__heading">
+            <svg class="family-flower" aria-hidden="true" viewBox="0 0 48 48"><g fill="currentColor"><ellipse cx="24" cy="10" rx="6" ry="10"/><ellipse cx="24" cy="38" rx="6" ry="10"/><ellipse cx="10" cy="24" rx="10" ry="6"/><ellipse cx="38" cy="24" rx="10" ry="6"/><ellipse cx="14" cy="14" rx="6" ry="10" transform="rotate(-45 14 14)"/><ellipse cx="34" cy="14" rx="6" ry="10" transform="rotate(45 34 14)"/><ellipse cx="14" cy="34" rx="6" ry="10" transform="rotate(45 14 34)"/><ellipse cx="34" cy="34" rx="6" ry="10" transform="rotate(-45 34 34)"/></g><circle cx="24" cy="24" r="6" fill="#ffdf62"/></svg><h3>On participe en…</h3>
           </div>
+          <ul class="participation-list">
+            <li><span>Réunions</span><span>Échanger et décider ensemble</span></li>
+            <li><span>Temps forts</span><span>Préparer les événements de la crèche</span></li>
+            <li><span>Au quotidien</span><span>Partager des moments avec les enfants et l’équipe</span></li>
+            <li><span>Sorties</span><span>Accompagner les activités à l’extérieur</span></li>
+          </ul>
         </div>
-        <aside class="hero-page hero-page--notes" aria-label="Repères sur la crèche">
-          <p class="hero-capacity"><strong>20</strong><span>enfants<br>maximum</span></p>
-          <div class="note-rule" aria-hidden="true"></div>
-          <p class="note-copy">Les familles et les professionnels prennent part au projet.</p>
-          <a class="note-link" href="#association">Comment ça marche&nbsp;?</a>
-          <p class="note-footer">Muret · depuis 1985</p>
-        </aside>
       </div>
     </section>
 
-    <section class="practical section-shell" id="infos" aria-labelledby="infos-title">
-      <div class="practical__heading">
-        <h2 id="infos-title">Les repères pratiques</h2>
-        <p>Un accueil collectif à Muret pour les jeunes enfants et leurs familles.</p>
-      </div>
-      <dl class="practical-list">
-        <div class="practical-list__row">
-          <dt>Âges accueillis</dt>
-          <dd>De 10 semaines à 5 ans révolus</dd>
+    <section class="practical" id="infos" aria-labelledby="infos-title">
+      <div class="practical__inner">
+        <div class="practical__heading">
+          <h2 id="infos-title">Les repères pratiques.</h2>
         </div>
-        <div class="practical-list__row">
-          <dt>Horaires</dt>
-          <dd>Du lundi au vendredi, de 7h30 à 18h30</dd>
-        </div>
-        <div class="practical-list__row">
-          <dt>Adresse</dt>
-          <dd>28 Boulevard Aristide Briand<br>31600 Muret</dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="association section-shell" id="association" aria-labelledby="association-title">
-      <div class="association__intro">
-        <h2 id="association-title">Les familles font vivre la crèche.</h2>
-        <p>Déclarée en 1985, l’association Crèch’And Dodo gère la structure à Muret. Familles et professionnels prennent part au projet et aux décisions qui font vivre la crèche.</p>
-        <p>La petite taille de la structure permet aux parents et à l’équipe de se rencontrer et de construire ensemble le quotidien des enfants.</p>
-      </div>
-      <div class="association__agenda" aria-label="La participation des familles">
-        <p class="agenda-title">Dans la vie de la crèche</p>
-        <ul class="agenda-list">
-          <li><span>Réunions</span><span>Échanger et décider ensemble</span></li>
-          <li><span>Temps forts</span><span>Préparer les événements de la crèche</span></li>
-          <li><span>Au quotidien</span><span>Partager des moments avec les enfants et l’équipe</span></li>
-          <li><span>Sorties</span><span>Accompagner les activités à l’extérieur</span></li>
-        </ul>
+        <dl class="practical-list">
+          <div class="practical-item practical-item--ages">
+            <dt>Âges accueillis</dt>
+            <dd>De 10 semaines à 5 ans révolus</dd>
+          </div>
+          <div class="practical-item practical-item--hours">
+            <dt>Horaires</dt>
+            <dd>Du lundi au vendredi<br>de 7h30 à 18h30</dd>
+          </div>
+          <div class="practical-item practical-item--address">
+            <dt>Adresse</dt>
+            <dd>28 Boulevard Aristide Briand<br>31600 Muret</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <section class="repas" aria-labelledby="repas-title">
-      <div class="repas__label" aria-hidden="true">À table<br>ensemble</div>
-      <div class="repas__copy">
-        <h2 id="repas-title">Les repas sont préparés sur place.</h2>
-        <p>Une petite structure, des repas préparés sur place : un repère concret du quotidien de Crèch’And Dodo.</p>
+    <section class="meals" aria-labelledby="meals-title">
+        <div class="meals__inner">
+        <figure class="meals-photo">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Assiette colorée de légumes — photo d’ambiance" loading="lazy">
+          <figcaption>Des couleurs dans l’assiette <span>· Photo d’ambiance</span></figcaption>
+        </figure>
+        <div class="meals__copy">
+          <p class="meals__hello">Miam, à table&nbsp;!</p>
+          <h2 id="meals-title">Les repas sont préparés sur place.</h2>
+          <p class="meals__note">Une petite fenêtre sur le quotidien de la crèche, où l’on partage aussi les repas.</p>
+        </div>
+        <img class="meals-flower" src="assets/illustrations/garden.svg" alt="" aria-hidden="true">
       </div>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact__intro">
-        <h2 id="contact-title">Vous souhaitez en savoir plus&nbsp;?</h2>
-        <p>Découvrez le projet associatif, puis contactez l’équipe pour parler de l’accueil de votre enfant.</p>
-      </div>
-      <div class="contact__channels">
-        <div class="contact-channel">
-          <h3>L’équipe de la crèche</h3>
-          <a class="contact-channel__main" href="tel:+33561569065">05 61 56 90 65</a>
-          <a href="mailto:crech.and.dodo@orange.fr">crech.and.dodo@orange.fr</a>
+      <div class="contact__inner">
+        <div class="contact__intro">
+          <h2 id="contact-title">Une question sur l’accueil ou l’association&nbsp;?</h2>
+          <p>Contactez l’équipe pour parler de l’accueil de votre enfant, ou écrivez au bureau de l’association.</p>
         </div>
-        <div class="contact-channel">
-          <h3>L’association</h3>
-          <a class="contact-channel__main" href="mailto:bureau.crechanddodo@gmail.com">Écrire au bureau</a>
-          <a href="mailto:bureau.crechanddodo@gmail.com">bureau.crechanddodo@gmail.com</a>
+        <div class="contact__channels">
+          <div class="contact-channel contact-channel--team">
+            <h3>L’équipe de la crèche</h3>
+            <a class="contact-channel__phone" href="tel:+33561569065">05 61 56 90 65</a>
+            <a href="mailto:crech.and.dodo@orange.fr">crech.and.dodo@orange.fr</a>
+          </div>
+          <div class="contact-channel contact-channel--association">
+            <h3>L’association</h3>
+            <a class="contact-channel__email" href="mailto:bureau.crechanddodo@gmail.com">Écrire au bureau</a>
+            <a href="mailto:bureau.crechanddodo@gmail.com">bureau.crechanddodo@gmail.com</a>
+          </div>
         </div>
       </div>
     </section>
@@ -118,7 +132,7 @@
       <span class="wordmark__name">Crèch’And Dodo</span>
       <span class="wordmark__place">28 Boulevard Aristide Briand · 31600 Muret</span>
     </a>
-    <a href="#accueil">Retour en haut</a>
+    <a class="footer-top" href="#accueil">Retour en haut</a>
   </footer>
 </body>
 </html>

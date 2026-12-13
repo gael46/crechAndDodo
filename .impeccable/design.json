@@ -1,73 +1,50 @@
 {
-  "schemaVersion": 2,
-  "generatedAt": "2026-12-12T15:05:40+01:00",
-  "title": "Design System: Crèch’And Dodo",
-  "extensions": {
-    "colorMeta": {
-      "leaf": {"role":"primary","displayName":"Leaf Green","canonical":"#174f37","tonalRamp":["#0b2418","#103522","#174f37","#286b4a","#4f8b67","#83a991","#b5cfb9","#eaf3e9"]},
-      "leaf-deep": {"role":"primary","displayName":"Deep Leaf","canonical":"#123b2b","tonalRamp":["#081c13","#0d2c1f","#123b2b","#28533f","#47725a","#77947e","#b3c4b4","#edf2ed"]},
-      "leaf-mid": {"role":"secondary","displayName":"Garden Green","canonical":"#36734b","tonalRamp":["#163321","#214c31","#36734b","#548f63","#79ab83","#a7c6a7","#cee1c8","#f1f4e9"]},
-      "paper": {"role":"neutral","displayName":"Garden Paper","canonical":"#fffaf0","tonalRamp":["#514a3c","#746c5b","#9b917d","#c1b8a2","#ded6c4","#f1eada","#fff6e5","#fffaf0"]},
-      "white": {"role":"neutral","displayName":"White","canonical":"#fffdf7","tonalRamp":["#514a3c","#746c5b","#9b917d","#c1b8a2","#ded6c4","#f3edde","#fff9eb","#fffdf7"]},
-      "coral": {"role":"secondary","displayName":"Coral","canonical":"#ff806d","tonalRamp":["#59231d","#87372d","#c15242","#e56a58","#ff806d","#ffab9c","#ffd2c9","#fff0ea"]},
-      "sun": {"role":"secondary","displayName":"Sun Yellow","canonical":"#ffdf62","tonalRamp":["#594900","#877000","#b79a1a","#dcc13d","#ffdf62","#ffe98e","#fff3ba","#fffae3"]},
-      "mint": {"role":"secondary","displayName":"Mint","canonical":"#a9ddb4","tonalRamp":["#244a2a","#3c6741","#58865f","#7eaa83","#a9ddb4","#c4e8c9","#ddf1db","#f3f8ea"]},
-      "sky": {"role":"secondary","displayName":"Sky Blue","canonical":"#b6e3ed","tonalRamp":["#1f4d59","#2b6d7c","#428ea0","#75bac8","#b6e3ed","#cdeef2","#e0f5f5","#f3faf5"]},
-      "blue": {"role":"primary","displayName":"Clear Blue","canonical":"#287c91","tonalRamp":["#102e39","#1b4d5c","#287c91","#4594a8","#70b0bd","#9dcdd3","#cde5e6","#f1f7f1"]},
-      "pink": {"role":"secondary","displayName":"Petal Pink","canonical":"#f5b5c3","tonalRamp":["#552533","#843c4e","#ae596d","#d67a8a","#f5b5c3","#f8cbd2","#fbe1e5","#fff4ee"]},
-      "rule": {"role":"neutral","displayName":"Leaf Rule","canonical":"rgba(18, 59, 43, 0.32)"}
+  "schemaVersion":2,
+  "generatedAt":"2026-12-13T08:29:40+01:00",
+  "title":"Design System: Crèch’And Dodo",
+  "extensions":{
+    "colorMeta":{
+      "plum":{"role":"primary","displayName":"Plum Ink","canonical":"#302457","tonalRamp":["#120d22","#20183a","#302457","#514189","#7568a7","#a399c6","#d1cbe2","#f4f1f8"]},
+      "violet":{"role":"secondary","displayName":"Violet","canonical":"#514189","tonalRamp":["#1b1630","#302457","#514189","#6f60a0","#9286b7","#b9b2d1","#dcd8e8","#f5f3f8"]},
+      "paper":{"role":"neutral","displayName":"Warm Paper","canonical":"#fffaf0","tonalRamp":["#524b3e","#776f5e","#9d937e","#c1b8a4","#e1d8c6","#f3eadb","#fff6e6","#fffaf0"]},
+      "white":{"role":"neutral","displayName":"White","canonical":"#fffdf7","tonalRamp":["#524b3e","#776f5e","#9d937e","#c1b8a4","#e1d8c6","#f3edde","#fff9ec","#fffdf7"]},
+      "coral":{"role":"secondary","displayName":"Tomato Coral","canonical":"#f0644f","tonalRamp":["#57221c","#87372d","#b54a3d","#d95b49","#f0644f","#f69180","#fac1b7","#fff0ea"]},
+      "sun":{"role":"secondary","displayName":"Sun Yellow","canonical":"#ffd64f","tonalRamp":["#574600","#826b00","#ad8f16","#d3b231","#ffd64f","#ffe581","#fff0b7","#fff9e2"]},
+      "mint":{"role":"secondary","displayName":"Mint","canonical":"#45b687","tonalRamp":["#173e2c","#236144","#32885f","#45b687","#73cba5","#a1dec2","#d2f0e2","#f2faf6"]},
+      "sky":{"role":"secondary","displayName":"Sky Blue","canonical":"#bdeaf4","tonalRamp":["#214953","#36717d","#5999a5","#8cc6d0","#bdeaf4","#d4f1f6","#e8f8fa","#f6fcfd"]},
+      "blue":{"role":"primary","displayName":"Cobalt","canonical":"#3e73ca","tonalRamp":["#152646","#214178","#2f5ba2","#3e73ca","#6b95d7","#9bb7e5","#cedcf2","#f2f6fc"]},
+      "lilac":{"role":"secondary","displayName":"Lilac","canonical":"#bda6eb","tonalRamp":["#302247","#503b78","#785ea8","#9c84cc","#bda6eb","#d0c0f1","#e4daf8","#f7f3fd"]},
+      "rule":{"role":"neutral","displayName":"Mural Rule","canonical":"rgba(48, 36, 87, 0.3)"}
     },
-    "typographyMeta": {
-      "display": {"displayName":"Rounded display","purpose":"Opening and section headlines."},
-      "hand": {"displayName":"Handwritten accent","purpose":"Short greetings and small moments of warmth."},
-      "body": {"displayName":"Clear body","purpose":"Paragraphs, navigation, practical details, and contact information."}
+    "typographyMeta":{
+      "display":{"displayName":"Rounded display","purpose":"Opening and section headlines."},
+      "hand":{"displayName":"Handwritten accent","purpose":"Short notes and greetings."},
+      "body":{"displayName":"Clear body","purpose":"Paragraphs, navigation, practical details, and contact information."}
     },
-    "shadows": [
-      {"name":"photo-frame","value":"0 14px 30px rgba(18, 59, 43, .18)","purpose":"Lift photo frames gently from their colored sections."},
-      {"name":"action-lift","value":"0 6px 15px rgba(18, 59, 43, .18)","purpose":"Give primary actions a clear raised surface."}
+    "shadows":[
+      {"name":"photo-frame","value":"0 14px 30px rgba(48, 36, 87, .18)","purpose":"Lift photo frames gently from their colored sections."},
+      {"name":"action-lift","value":"0 6px 15px rgba(48, 36, 87, .18)","purpose":"Signal the primary action as a raised surface."}
     ],
-    "motion": [
-      {"name":"ease-out","value":"cubic-bezier(.16, 1, .3, 1)","purpose":"Short hover lifts on actions; disabled under prefers-reduced-motion."}
-    ],
-    "breakpoints": [
-      {"name":"tablet","value":"900px"},
-      {"name":"mobile","value":"700px"},
-      {"name":"small-mobile","value":"380px"}
-    ]
+    "motion":[{"name":"ease-out","value":"cubic-bezier(.16, 1, .3, 1)","purpose":"Small action hover lifts; disabled under prefers-reduced-motion."}],
+    "breakpoints":[{"name":"tablet","value":"900px"},{"name":"mobile","value":"700px"},{"name":"small-mobile","value":"380px"}]
   },
-  "components": [
-    {"name":"Header Call","kind":"button","refersTo":"header-call","description":"Always-visible phone action in the header.","html":"<a href=\"tel:+33561569065\" class=\"ds-call\">Appeler la crèche</a>","css":".ds-call{display:inline-flex;min-height:50px;align-items:center;justify-content:center;padding:.72rem 1.2rem;border:0;border-radius:999px;background:#174f37;color:#fffdf7;font:900 .96rem/1.2 Nunito Sans,sans-serif;box-shadow:0 5px 13px rgba(18,59,43,.17);transition:transform 180ms ease,background-color 180ms ease}.ds-call:hover{background:#123b2b;transform:translateY(-2px)}.ds-call:focus-visible{outline:3px solid #287c91;outline-offset:4px}.ds-call:active{transform:translateY(0)}"},
-    {"name":"Primary Action","kind":"button","refersTo":"primary-action","description":"Green pill link into the family participation story.","html":"<a href=\"#association\" class=\"ds-primary\">Découvrir la vie de la crèche</a>","css":".ds-primary{display:inline-flex;min-height:54px;align-items:center;justify-content:center;gap:.6rem;padding:.72rem 1.35rem;border:0;border-radius:999px;background:#174f37;color:#fffdf7;font:900 .96rem/1.2 Nunito Sans,sans-serif;box-shadow:0 6px 15px rgba(18,59,43,.18);transition:transform 180ms ease,background-color 180ms ease}.ds-primary:hover{background:#123b2b;transform:translateY(-2px)}.ds-primary:focus-visible{outline:3px solid #287c91;outline-offset:4px}.ds-primary:active{transform:translateY(0)}"},
-    {"name":"Navigation","kind":"nav","refersTo":"site-nav","description":"Three clear in-page routes with a visible hover underline.","html":"<nav aria-label=\"Navigation principale\" class=\"ds-nav\"><a href=\"#association\">L’association</a><a href=\"#infos\">L’accueil</a><a href=\"#contact\">Contact</a></nav>","css":".ds-nav{display:flex;align-items:center;gap:1.4rem}.ds-nav a{padding:.4rem .1rem;color:#123b2b;font:850 .94rem/1.4 Nunito Sans,sans-serif;text-decoration-color:transparent;text-decoration-thickness:3px;text-underline-offset:.35em}.ds-nav a:hover,.ds-nav a:focus-visible{text-decoration-color:#ff806d}.ds-nav a:focus-visible{outline:3px solid #287c91;outline-offset:3px}.ds-nav a:active{color:#174f37}"},
-    {"name":"Garden Welcome","kind":"custom","refersTo":"garden-welcome","description":"Bright welcome with one labeled ambiance photo and original botanical artwork.","html":"<section class=\"ds-welcome\"><h1>Grandir ensemble, à son rythme.</h1><p>Une crèche associative à Muret, pour 20 enfants.</p><a href=\"#association\">Découvrir la vie de la crèche</a></section>","css":".ds-welcome{padding:clamp(2.4rem,5vw,4.4rem) .5rem;background:#b6e3ed;color:#123b2b}.ds-welcome h1{max-width:9.5ch;margin:0;font:800 clamp(3.8rem,7vw,6rem)/.92 Bricolage Grotesque,sans-serif;letter-spacing:-.04em}.ds-welcome p{max-width:44ch;font:400 1.05rem/1.62 Nunito Sans,sans-serif}.ds-welcome a{display:inline-flex;min-height:54px;align-items:center;padding:.72rem 1.35rem;border-radius:999px;background:#174f37;color:#fffdf7;font-weight:900}.ds-welcome a:hover{background:#123b2b}.ds-welcome a:focus-visible{outline:3px solid #287c91;outline-offset:4px}.ds-welcome a:active{transform:translateY(1px)}"},
-    {"name":"Family Participation","kind":"custom","refersTo":"participation-list","description":"Open, ruled participation rows on a joyful coral field.","html":"<ul class=\"ds-family\"><li><strong>Réunions</strong><span>Échanger et décider ensemble</span></li><li><strong>Sorties</strong><span>Accompagner les activités à l’extérieur</span></li></ul>","css":".ds-family{margin:0;padding:0;list-style:none;border-top:2px solid rgba(18,59,43,.32);color:#123b2b}.ds-family li{display:grid;grid-template-columns:minmax(8.5rem,.72fr) 1fr;gap:1.25rem;padding:.9rem 0;border-bottom:2px solid rgba(18,59,43,.32)}.ds-family strong{font-weight:900}.ds-family a:focus-visible{outline:3px solid #287c91;outline-offset:3px}.ds-family a:active{color:#174f37}"},
-    {"name":"Practical Facts","kind":"custom","refersTo":"practical-list","description":"Open definition list for ages, opening hours, and address.","html":"<dl class=\"ds-facts\"><div><dt>Âges accueillis</dt><dd>De 10 semaines à 5 ans révolus</dd></div></dl>","css":".ds-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin:0;color:#123b2b}.ds-facts div{padding-top:1rem;border-top:3px solid #174f37}.ds-facts dt{margin-bottom:.75rem;font-size:.88rem;font-weight:900}.ds-facts dd{margin:0;font:700 clamp(1.35rem,2.2vw,1.85rem)/1.2 Bricolage Grotesque,sans-serif}.ds-facts a:focus-visible{outline:3px solid #287c91;outline-offset:3px}.ds-facts a:active{color:#174f37}"},
-    {"name":"Meals","kind":"custom","refersTo":"meals","description":"Labeled food ambiance photo beside the confirmed on-site meal fact.","html":"<figure class=\"ds-meal\"><img src=\"\" alt=\"Photo d’ambiance\"><figcaption>Photo d’ambiance</figcaption></figure>","css":".ds-meal{overflow:hidden;margin:0;border:9px solid #fffdf7;background:#fffdf7;box-shadow:0 14px 30px rgba(18,59,43,.18)}.ds-meal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.ds-meal figcaption{padding:.65rem .75rem;color:#123b2b;font:700 1rem/1.3 Kalam,cursive}.ds-meal a:focus-visible{outline:3px solid #287c91;outline-offset:3px}.ds-meal a:active{transform:translateY(1px)}"},
-    {"name":"Contact Channels","kind":"custom","refersTo":"contact-channels","description":"Separate direct contact paths for the crèche team and association bureau.","html":"<div class=\"ds-contact\"><h3>L’équipe de la crèche</h3><a href=\"tel:+33561569065\">05 61 56 90 65</a><a href=\"mailto:crech.and.dodo@orange.fr\">crech.and.dodo@orange.fr</a></div>","css":".ds-contact{padding-top:.85rem;border-top:3px solid #174f37;color:#123b2b}.ds-contact h3{margin:0 0 1rem;font:900 .9rem/1.4 Nunito Sans,sans-serif}.ds-contact a{display:block;width:fit-content;max-width:100%;margin-bottom:.5rem;overflow-wrap:anywhere;color:inherit}.ds-contact a:hover{text-decoration-color:#123b2b}.ds-contact a:focus-visible{outline:3px solid #287c91;outline-offset:3px}.ds-contact a:active{color:#174f37}"}
+  "components":[
+    {"name":"Header Call","kind":"button","refersTo":"header-call","description":"Always-visible phone action in the header.","html":"<a href=\"tel:+33561569065\" class=\"ds-call\">Appeler la crèche</a>","css":".ds-call{min-height:50px;padding:.72rem 1.2rem;border:0;border-radius:999px;background:#302457;color:#fffdf7;font-weight:900;box-shadow:0 5px 13px rgba(48,36,87,.17)}.ds-call:hover{background:#514189;transform:translateY(-2px)}.ds-call:focus-visible{outline:3px solid #3e73ca;outline-offset:4px}.ds-call:active{transform:translateY(0)}"},
+    {"name":"Primary Action","kind":"button","refersTo":"primary-action","description":"Plum pill link into family participation.","html":"<a href=\"#association\" class=\"ds-primary\">Découvrir l’association</a>","css":".ds-primary{min-height:54px;padding:.72rem 1.35rem;border:0;border-radius:999px;background:#302457;color:#fffdf7;font-weight:900;box-shadow:0 6px 15px rgba(48,36,87,.18)}.ds-primary:hover{background:#514189;transform:translateY(-2px)}.ds-primary:focus-visible{outline:3px solid #3e73ca;outline-offset:4px}.ds-primary:active{transform:translateY(0)}"},
+    {"name":"Navigation","kind":"nav","refersTo":"site-nav","description":"Three clear in-page routes with a visible hover underline.","html":"<nav class=\"ds-nav\"><a href=\"#association\">L’association</a><a href=\"#infos\">L’accueil</a><a href=\"#contact\">Contact</a></nav>","css":".ds-nav{display:flex;gap:1.4rem}.ds-nav a{color:#302457;text-decoration-color:transparent;text-underline-offset:.35em}.ds-nav a:hover,.ds-nav a:focus-visible{text-decoration-color:#f0644f}.ds-nav a:focus-visible{outline:3px solid #3e73ca;outline-offset:3px}.ds-nav a:active{color:#514189}"},
+    {"name":"Mural Welcome","kind":"custom","refersTo":"mural-welcome","description":"Sun-yellow welcome composition with a captioned art-supplies photo and original collage art.","html":"<section class=\"ds-mural\"><h1>On grandit, on partage.</h1><p>Une crèche associative à Muret, pour 20 enfants.</p><a href=\"#association\">Découvrir l’association</a></section>","css":".ds-mural{padding:clamp(2.4rem,5vw,4.4rem) .5rem;background:#ffd64f;color:#302457}.ds-mural h1{font:800 clamp(3.8rem,7vw,6rem)/.92 Bricolage Grotesque,sans-serif;letter-spacing:-.04em}.ds-mural a{display:inline-flex;min-height:54px;align-items:center;padding:.72rem 1.35rem;border-radius:999px;background:#302457;color:#fffdf7;font-weight:900}.ds-mural a:hover{background:#514189}.ds-mural a:focus-visible{outline:3px solid #3e73ca;outline-offset:4px}.ds-mural a:active{transform:translateY(1px)}"},
+    {"name":"Family Participation","kind":"custom","refersTo":"participation-list","description":"Open ruled rows on a bright coral field.","html":"<ul class=\"ds-family\"><li><strong>Réunions</strong><span>Échanger et décider ensemble</span></li></ul>","css":".ds-family{margin:0;padding:0;list-style:none;border-top:2px solid rgba(48,36,87,.3);color:#302457}.ds-family li{display:grid;grid-template-columns:minmax(8.5rem,.72fr) 1fr;gap:1.25rem;padding:.9rem 0;border-bottom:2px solid rgba(48,36,87,.3)}.ds-family a:focus-visible{outline:3px solid #3e73ca;outline-offset:3px}.ds-family a:active{color:#514189}"},
+    {"name":"Practical Facts","kind":"custom","refersTo":"practical-list","description":"Open definition list for ages, opening hours, and address.","html":"<dl class=\"ds-facts\"><div><dt>Âges accueillis</dt><dd>De 10 semaines à 5 ans révolus</dd></div></dl>","css":".ds-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;color:#302457}.ds-facts div{padding-top:1rem;border-top:3px solid #302457}.ds-facts dd{font:700 clamp(1.35rem,2.2vw,1.85rem)/1.2 Bricolage Grotesque,sans-serif}.ds-facts a:focus-visible{outline:3px solid #3e73ca;outline-offset:3px}.ds-facts a:active{color:#514189}"},
+    {"name":"Meals","kind":"custom","refersTo":"meals","description":"Captioned food ambiance photo beside the on-site meal fact.","html":"<figure class=\"ds-meal\"><img src=\"\" alt=\"Photo d’ambiance\"><figcaption>Photo d’ambiance</figcaption></figure>","css":".ds-meal{overflow:hidden;margin:0;border:9px solid #fffdf7;background:#fffdf7;box-shadow:0 14px 30px rgba(48,36,87,.18)}.ds-meal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.ds-meal figcaption{padding:.65rem .75rem;color:#302457;font:700 1rem/1.3 Kalam,cursive}.ds-meal a:focus-visible{outline:3px solid #3e73ca;outline-offset:3px}.ds-meal a:active{transform:translateY(1px)}"},
+    {"name":"Contact Channels","kind":"custom","refersTo":"contact-channels","description":"Distinct direct contact routes for the team and association.","html":"<div class=\"ds-contact\"><h3>L’équipe de la crèche</h3><a href=\"tel:+33561569065\">05 61 56 90 65</a></div>","css":".ds-contact{padding-top:.85rem;border-top:3px solid #302457;color:#302457}.ds-contact a{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;color:inherit}.ds-contact a:hover{text-decoration-color:#302457}.ds-contact a:focus-visible{outline:3px solid #3e73ca;outline-offset:3px}.ds-contact a:active{color:#514189}"}
   ],
-  "narrative": {
-    "northStar": "Le jardin des petits.",
-    "overview": "The site feels like a sunny path through a lively garden: friendly, colorful, and shared. Crisp original plant illustrations guide the eye alongside clearly labeled ambiance photography. Photos stay generic until the association supplies images of its real spaces; no child faces appear.",
-    "keyCharacteristics": [
-      "Leaf green anchors sunny yellow, coral, sky blue, mint, and petal pink fields.",
-      "Bricolage Grotesque and Nunito Sans keep information clear; Kalam adds a small handwritten voice to welcoming labels.",
-      "Leaf, flower, and path motifs guide the scroll without hiding practical details or contact actions."
-    ],
-    "rules": [
-      {"section":"colors","body":"Generic imagery always carries a “Photo d’ambiance” caption and never stands in for the actual crèche.","name":"The Labeled Photo Rule"},
-      {"section":"colors","body":"Deep leaf ink carries essential text on every bright field.","name":"The Clear Leaf Rule"}
-    ],
-    "dos": [
-      "Keep the phone action visible in the header and both contact channels at the end.",
-      "Caption generic photos as ambiance images until actual crèche photos are available.",
-      "Keep illustrations clear, colorful, and separate from factual details.",
-      "Preserve keyboard focus, readable contrast, responsive flow, and reduced-motion behavior."
-    ],
-    "donts": [
-      "Don’t show children or imply generic photos depict the crèche’s actual rooms.",
-      "Don’t add unconfirmed fees, names, services, testimonials, or operating claims.",
-      "Don’t let decoration crowd the practical facts or contact links."
-    ]
+  "narrative":{
+    "northStar":"La grande fresque collective.",
+    "overview":"The site reads like a community mural in progress: energetic, tactile, and made of distinct pieces that come together. Large cut-paper shapes and crisp original vector art carry the visual story; short handwritten notes bring warmth while practical copy remains straightforward. Generic art-supply and meal photographs are labeled as ambiance images. No child faces or images of the actual crèche are implied.",
+    "keyCharacteristics":["Saturated plum, coral, sun yellow, cobalt, lilac, and mint fields meet warm white paper.","Bricolage Grotesque gives headlines a rounded, confident shape; Kalam is reserved for brief notes, and Nunito Sans for practical reading.","Cut-paper forms and brush-like marks connect the page without enclosing content in repeated cards."],
+    "rules":[{"section":"colors","body":"The mural guides the story; confirmed facts and contacts remain plain and legible.","name":"The Shared Canvas Rule"},{"section":"colors","body":"Generic photographs carry a “Photo d’ambiance” caption and never stand in for the actual crèche.","name":"The Labeled Photo Rule"}],
+    "dos":["Keep “Appeler la crèche” visible in the header and both contact channels at the end.","Caption generic photos as ambiance images until actual crèche photos are available.","Use original vector collage forms and keep practical facts plain and legible.","Preserve keyboard focus, readable contrast, responsive flow, and reduced-motion behavior."],
+    "donts":["Don't show children or imply generic photos depict the crèche's actual rooms.","Don't add unconfirmed fees, names, services, testimonials, or operating claims.","Don't let decoration crowd the practical facts or contact links."]
   }
 }
 
